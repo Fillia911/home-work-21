@@ -98,4 +98,18 @@ function checkTemperature(temp, onHot, onCold) {
 }
 
 checkTemperature(33, showHotMessage, showColdMessage);
-checkTemperature(17, showHotMessage, showColdMessage);
+checkTemperature(
+  25,
+  function () {
+    return 'Anonim Hot';
+  },
+  () => 'Anonim Cold'
+);
+checkTemperature(22, showHotMessage, showColdMessage);
+checkTemperature(
+  17,
+  function () {
+    return 'Anonim Hot';
+  },
+  () => 'Anonim Cold'
+);

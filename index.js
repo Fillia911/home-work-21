@@ -25,9 +25,13 @@ const frontend = ['HTML', 'CSS', 'JavaScript'];
 const backend = ['Node.js', 'Express', 'MongoDB'];
 
 const frontendCopy = [...frontend];
+console.log(frontendCopy);
+
 const fullStack = [...frontend, ...backend];
+console.log(fullStack);
 
 const fullStackResume = ['Git', ...fullStack, 'Docker'];
+console.log(fullStackResume);
 
 frontend.push(...backend);
 
